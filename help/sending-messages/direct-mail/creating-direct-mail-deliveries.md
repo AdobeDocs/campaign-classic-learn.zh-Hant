@@ -37,4 +37,4 @@ ht-degree: 100%
 
 瞭解 [!UICONTROL Adobe Campaign] 中的[!UICONTROL direct mail]如何運作，以及瞭解如何建立、格式化及執行[!UICONTROL direct mail]傳遞。
 
->[!VIDEO](https://video.tv.adobe.com/v/21377?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509846?captions=chi_hant&quality=12&learn=on){transcript=true}
